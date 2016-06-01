@@ -28,12 +28,13 @@
 
 ###### `uploadcare.tabsCss.styles`
 
+###### `uploadcare.tabsCss.urls`
 
 ##### Methods
 
-###### `uploadcare.tabsCss.receiveDrop()`
+###### `uploadcare.tabsCss.addStyle()`
 
-###### `uploadcare.tabsCss.uploadDrop()`
+###### `uploadcare.tabsCss.addUrl()`
 
 
 ### Objects
