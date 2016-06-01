@@ -10,31 +10,68 @@
 
 #### [`uploadcare.dragdrop`](https://uploadcare.com/documentation/javascript_api/#drag-and-drop)
 
-##### Properties
-
-###### `uploadcare.dragdrop.support`
-
-##### Methods
-
-###### `uploadcare.dragdrop.receiveDrop()`
-
-###### `uploadcare.dragdrop.uploadDrop()`
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Type</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>uploadcare.dragdrop.support</td>
+<td>boolean</td>
+<td></td>
+</tr>
+<tr>
+<td>uploadcare.dragdrop.receiveDrop()</td>
+<td>function</td>
+<td></td>
+</tr>
+<tr>
+<td>uploadcare.dragdrop.uploadDrop()</td>
+<td>function</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 #### `uploadcare.locales`
 
 #### [`uploadcare.tabsCss`](https://uploadcare.com/documentation/javascript_api/#sources-style)
 
-##### Properties
-
-###### `uploadcare.tabsCss.styles`
-
-###### `uploadcare.tabsCss.urls`
-
-##### Methods
-
-###### `uploadcare.tabsCss.addStyle()`
-
-###### `uploadcare.tabsCss.addUrl()`
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Type</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>uploadcare.tabsCss.styles</td>
+<td>array</td>
+<td></td>
+</tr>
+<tr>
+<td>uploadcare.tabsCss.urls</td>
+<td>array</td>
+<td></td>
+</tr>
+<tr>
+<td>uploadcare.tabsCss.addStyle()</td>
+<td>function</td>
+<td></td>
+</tr>
+<tr>
+<td>uploadcare.tabsCss.addUrl()</td>
+<td>function</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 
 ### Objects
